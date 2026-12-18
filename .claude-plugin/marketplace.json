@@ -7,11 +7,11 @@
   },
   "plugins": [
     {
-      "name": " product-manager-plugin-project2",
+      "name": "product-manager-plugin-project2",
       "description": "Natural-language tools for the Product Management API",
       "source": {
         "source": "github",
-        "repo": " ArshadKhajaQureshi/product-manager-plugin-project ",
+        "repo": "ArshadKhajaQureshi/product-manager-plugin-project",
         "ref": "main"
       }
     }
