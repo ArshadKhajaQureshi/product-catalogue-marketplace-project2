@@ -1,0 +1,19 @@
+{
+  "name": "product-catalogue-marketplace-project2",
+  "description": "Internal plugins for the product catalogue engineering team",
+  "owner": {
+    "name": "Your name",
+    "email": "example@email.com"
+  },
+  "plugins": [
+    {
+      "name": " product-manager-plugin-project2",
+      "description": "Natural-language tools for the Product Management API",
+      "source": {
+        "source": "github",
+        "repo": " ArshadKhajaQureshi/product-manager-plugin-project ",
+        "ref": "main"
+      }
+    }
+  ]
+}
